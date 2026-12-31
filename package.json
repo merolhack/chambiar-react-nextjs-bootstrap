@@ -3,7 +3,7 @@
   "version": "2.8.0",
   "private": true,
   "engines": {
-    "node": "20.x"
+    "node": ">=22"
   },
   "scripts": {
     "dev": "cross-env NODE_OPTIONS='--inspect' next dev -p 3001 --turbopack --experimental-https",
